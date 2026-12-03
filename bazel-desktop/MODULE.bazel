@@ -16,7 +16,7 @@ bazel_dep(name = "rules_compose_preview", version = "1.0.0")
 # Independent, immutable rule module; preview CLI remains separately staged/pinned.
 git_override(
     module_name = "rules_compose_preview",
-    commit = "5c4324ace5cb17b7b90d8a88bed67523fed77951",
+    commit = "777a0563fd23d7da74fea8d367fd6c6492c64194",
     remote = "https://github.com/yschimke/compose-preview-bazel.git",
 )
 
