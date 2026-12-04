@@ -1,8 +1,14 @@
 pluginManagement {
   repositories {
+    google {
+      mavenContent {
+        includeGroupAndSubgroups("androidx")
+        includeGroupAndSubgroups("com.android")
+        includeGroupAndSubgroups("com.google")
+      }
+    }
     gradlePluginPortal()
     mavenCentral()
-    google()
   }
 }
 
@@ -13,14 +19,24 @@ plugins {
 dependencyResolutionManagement {
   repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
   repositories {
+    google {
+      mavenContent {
+        includeGroupAndSubgroups("androidx")
+        includeGroupAndSubgroups("com.android")
+        includeGroupAndSubgroups("com.google")
+      }
+    }
     mavenCentral()
-    google()
     // Gradle Tooling API artifacts (`org.gradle:gradle-tooling-api:*`) — pulled in transitively by
     // `:compose-preview-scripting`'s `gradle-preview-driver` dependency. Lives on Gradle's libs
     // releases repo, not Maven Central.
-    maven("https://repo.gradle.org/gradle/libs-releases") {
-      name = "gradleLibsReleases"
-      content { includeGroup("org.gradle") }
+    exclusiveContent {
+      forRepository {
+        maven("https://repo.gradle.org/gradle/libs-releases") {
+          name = "gradleLibsReleases"
+        }
+      }
+      filter { includeGroup("org.gradle") }
     }
     maven("https://central.sonatype.com/repository/maven-snapshots/") {
       name = "ossSnapshots"
