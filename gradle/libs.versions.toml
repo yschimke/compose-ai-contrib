@@ -10,7 +10,7 @@ composeaiDaemon = "3.30.2"
 composeaiContracts = "3.48.0"
 composeaiDriver = "2.109.0"
 compose = "1.12.2"
-kotlin = "2.4.21"
+kotlin = "2.5.0"
 junit = "4.13.2"
 truth = "1.4.5"
 # ClassGraph drives the bundle producer's reachability closure walk — the same
