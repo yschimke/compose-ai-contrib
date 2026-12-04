@@ -12,6 +12,21 @@
         "/^ee\\.schimke\\.composeai($|[.:])/",
         "yschimke/compose-ai-tools"
       ]
+    },
+    {
+      "description": "Bazel's kotlin-compose-compiler-plugin-embeddable must stay locked to rules_kotlin's bundled Kotlin compiler (2.4.21; 2.5.0 is not on BCR and crashes KotlinCompile with NoSuchMethodError). Update alongside rules_kotlin.",
+      "matchManagers": ["bazel-module"],
+      "matchPackageNames": ["org.jetbrains.kotlin:kotlin-compose-compiler-plugin-embeddable"],
+      "enabled": false
+    },
+    {
+      "description": "bazel-apk compiles against android-36 and pins navigationevent 1.0.0; Compose 1.13.x declares minCompileSdk = 37.1 and triggers a strict navigationevent-android conflict in Coursier. Remove when bazel-apk moves to android-37.1+.",
+      "matchManagers": ["bazel-module"],
+      "matchPackageNames": [
+        "/^androidx\\.compose\\.(animation|foundation|material|runtime|ui)($|[.:])/",
+        "androidx.compose.material3:material3"
+      ],
+      "allowedVersions": "!/^(1\\.13(\\..*)?|1\\.5(\\..*)?|.*-SNAPSHOT|.*-compat)$/"
     }
   ]
 }
