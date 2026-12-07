@@ -1,14 +1,14 @@
 [versions]
 # Tools, sessions, daemons and contracts now publish independently.
-composeai = "2.109.0"
-composeaiSession = "2.109.0"
+composeai = "2.109.1"
+composeaiSession = "2.109.1"
 # render-session-api publishes only when it changes, so it trails the rest of the session line
 # (compose-ai-tools-bom 2.74.1 pins it at 2.72.0 beside render-cli 2.74.1). A shared ref made
 # Renovate propose a render-session-api version that was never published.
-composeaiSessionApi = "2.109.0"
+composeaiSessionApi = "2.109.1"
 composeaiDaemon = "3.30.2"
 composeaiContracts = "3.48.0"
-composeaiDriver = "2.109.0"
+composeaiDriver = "2.109.1"
 compose = "1.13.0"
 kotlin = "2.5.0"
 junit = "4.13.2"
