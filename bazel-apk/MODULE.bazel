@@ -48,7 +48,7 @@ bazel_dep(name = "rules_android", version = "0.8.2")
 bazel_dep(name = "rules_compose_preview", version = "1.0.0")
 git_override(
     module_name = "rules_compose_preview",
-    commit = "c9fb5d91cfc50b156d96ae8614128ac93bfaba16",
+    commit = "114d5be7dc7a104f284298fb901f970370c09d3b",
     remote = "https://github.com/yschimke/compose-preview-bazel.git",
 )
 
