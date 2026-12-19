@@ -16,6 +16,9 @@ on:
       - ".github/workflows/buck2.yml"
   workflow_dispatch:
 
+permissions:
+  contents: read
+
 jobs:
   buck2-resources:
     runs-on: ubuntu-latest
