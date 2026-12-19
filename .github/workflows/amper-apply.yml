@@ -15,6 +15,7 @@ on:
     paths:
       - "amper-cmp-desktop/**"
       - "contract-tests/amper-cmp-desktop/**"
+      - "gradle/libs.versions.toml"
       - ".github/workflows/amper-apply.yml"
       - ".github/scripts/run-preview-pipeline.sh"
   push:
@@ -22,6 +23,7 @@ on:
     paths:
       - "amper-cmp-desktop/**"
       - "contract-tests/amper-cmp-desktop/**"
+      - "gradle/libs.versions.toml"
       - ".github/workflows/amper-apply.yml"
       - ".github/scripts/run-preview-pipeline.sh"
   workflow_dispatch:

@@ -14,6 +14,8 @@ on:
       - "gradle/libs.versions.toml"
       - "settings.gradle.kts"
       - ".github/workflows/compose-preview-scripting.yml"
+  schedule:
+    - cron: "0 7 * * 1"
   workflow_dispatch:
 
 permissions:

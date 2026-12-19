@@ -32,6 +32,8 @@ on:
       - ".github/scripts/check-android-render.py"
       - ".github/scripts/annotate-errors.sh"
       - ".github/workflows/bazel.yml"
+  schedule:
+    - cron: "30 6 * * 1"
   workflow_dispatch:
 
 permissions:

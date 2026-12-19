@@ -6,6 +6,7 @@ on:
       - "buck2/**"
       - "buck2-desktop/**"
       - "buck2-android/**"
+      - "gradle/libs.versions.toml"
       - ".github/workflows/buck2.yml"
   push:
     branches: [main]
@@ -13,7 +14,10 @@ on:
       - "buck2/**"
       - "buck2-desktop/**"
       - "buck2-android/**"
+      - "gradle/libs.versions.toml"
       - ".github/workflows/buck2.yml"
+  schedule:
+    - cron: "45 6 * * 1"
   workflow_dispatch:
 
 permissions:
