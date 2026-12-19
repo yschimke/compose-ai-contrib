@@ -4,12 +4,16 @@ on:
   pull_request:
     paths:
       - "amper-android/**"
+      - "gradle/libs.versions.toml"
       - ".github/workflows/amper-android.yml"
   push:
     branches: [main]
     paths:
       - "amper-android/**"
+      - "gradle/libs.versions.toml"
       - ".github/workflows/amper-android.yml"
+  schedule:
+    - cron: "15 6 * * 1"
   workflow_dispatch:
 
 permissions:
